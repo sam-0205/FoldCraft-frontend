@@ -10,7 +10,6 @@ import {
 import Link from "next/link";
 import { useAuthStore } from "@/lib/store";
 
-const { isAuthenticated } = useAuthStore();
 const LINKS = {
   Learn: [
     { label: "Explore", href: "/explore" },
@@ -30,6 +29,7 @@ const LINKS = {
 };
 
 export default function Footer() {
+  const { isAuthenticated } = useAuthStore();
   return (
     <Box
       component="footer"
